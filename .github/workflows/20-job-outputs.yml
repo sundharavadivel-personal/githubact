@@ -17,7 +17,7 @@ jobs:
           echo "name=NAME"                >> "$GITHUB_OUTPUT"
           echo "timestamp=$(date -u +%FT%TZ)" >> "$GITHUB_OUTPUT"
           echo "Computed version $VERSION"
-          echo "computed timstamp $(date -u +%FT%TZ)"
+          echo "computed timestamp $(date -u +%FT%TZ)"
 
       - name: Accessing from another step
         run: |
